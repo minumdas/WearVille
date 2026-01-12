@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Backend: FashionBackendApplication",
+            "request": "launch",
+            "mainClass": "com.fashion.FashionBackendApplication",
+            "projectName": "fashion-backend",
+            "cwd": "${workspaceFolder}/fashion-backend"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Frontend: npm start",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "start"
+            ],
+            "cwd": "${workspaceFolder}/Myntru/myntru"
+        }
+    ]
+}
